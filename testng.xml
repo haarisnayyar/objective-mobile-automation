@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Appium Suite">
+
+    <test name="Launch Test">
+        <classes>
+            <class name="LaunchAppTest"/>
+            <class name="SelendroidRegistrationTest"/>
+            <class name="SelendroidBrowserFormTest"/>
+            <class name="SelendroidMainScreenFeaturesTest"/>
+            <class name="CloseAppTest"/>
+        </classes>
+    </test>
+
+</suite>
